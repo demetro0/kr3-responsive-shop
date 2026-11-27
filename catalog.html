@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <title>
+   Каталог — ShopProject
+  </title>
+  <meta content="Каталог электроники с фильтрами и сортировкой." name="description"/>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#123b63" name="theme-color"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/responsive.css" rel="stylesheet"/>
+  <script defer="" src="js/main.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Перейти к основному содержимому
+  </a>
+  <header class="site-header">
+   <div class="site-header__inner">
+    <a aria-label="ShopProject — главная" class="site-logo" href="index.html">
+     ShopProject
+    </a>
+    <button aria-controls="primary-navigation" aria-expanded="false" class="menu-toggle" type="button">
+     Меню
+     <span aria-hidden="true">
+      ☰
+     </span>
+    </button>
+    <nav aria-label="Основная навигация" class="site-nav" id="primary-navigation">
+     <ul class="site-nav__list">
+      <li>
+       <a href="index.html">
+        Главная
+       </a>
+      </li>
+      <li>
+       <a href="catalog.html">
+        Каталог
+       </a>
+      </li>
+      <li>
+       <a href="product.html">
+        Товар
+       </a>
+      </li>
+      <li>
+       <a href="order.html">
+        Оформить заказ
+       </a>
+      </li>
+      <li>
+       <a href="contacts.html">
+        Контакты
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container page-main" id="main">
+   <nav aria-label="Хлебные крошки" class="breadcrumbs">
+    <a href="index.html">
+     Главная
+    </a>
+    <span aria-current="page">
+     Каталог
+    </span>
+   </nav>
+   <header class="page-heading">
+    <p class="eyebrow">
+     Ассортимент
+    </p>
+    <h1>
+     Каталог товаров
+    </h1>
+    <p>
+     Выберите категорию и укажите желаемый диапазон цены.
+    </p>
+   </header>
+   <div class="catalog-layout">
+    <aside aria-labelledby="filter-title" class="catalog-filters">
+     <h2 id="filter-title">
+      Фильтры
+     </h2>
+     <form class="filters-form" id="filters-form">
+      <fieldset>
+       <legend>
+        Категория
+       </legend>
+       <label class="check-label">
+        <input name="category" type="checkbox" value="popular"/>
+        Популярные
+       </label>
+       <label class="check-label">
+        <input name="category" type="checkbox" value="new"/>
+        Новинки
+       </label>
+      </fieldset>
+      <fieldset>
+       <legend>
+        Цена, ₽
+       </legend>
+       <label for="price-from">
+        От
+       </label>
+       <input id="price-from" inputmode="numeric" min="0" name="minPrice" placeholder="0" type="number"/>
+       <label for="price-to">
+        До
+       </label>
+       <input id="price-to" inputmode="numeric" min="0" name="maxPrice" placeholder="20000" type="number"/>
+      </fieldset>
+      <button class="button" type="submit">
+       Применить
+      </button>
+      <button class="button button--secondary" id="reset-filters" type="reset">
+       Сбросить
+      </button>
+     </form>
+    </aside>
+    <section aria-labelledby="catalog-products-title" class="catalog-products">
+     <div class="catalog-toolbar">
+      <h2 id="catalog-products-title">
+       Все товары
+      </h2>
+      <label for="sort-products">
+       Сортировка
+      </label>
+      <select id="sort-products">
+       <option value="default">
+        По умолчанию
+       </option>
+       <option value="asc">
+        Сначала дешевле
+       </option>
+       <option value="desc">
+        Сначала дороже
+       </option>
+      </select>
+     </div>
+     <p aria-live="polite" class="results-count" id="results-count">
+      Найдено товаров: 4
+     </p>
+     <div class="products-grid" id="catalog-grid">
+      <article class="product-card">
+       <a class="product-card__image" href="product.html">
+        <img alt="Фотография: Наушники Sony" height="960" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" src="images/product-headphones-480.webp" srcset="images/product-headphones-480.webp 480w, images/product-headphones-960.webp 960w" width="960"/>
+       </a>
+       <div class="product-card__content">
+        <span class="eyebrow">
+         Хит продаж
+        </span>
+        <h3>
+         <a href="product.html">
+          Наушники Sony
+         </a>
+        </h3>
+        <p>
+         Чистый звук и удобная посадка.
+        </p>
+        <div class="product-card__bottom">
+         <strong class="price">
+          4 990 ₽
+         </strong>
+         <button class="button product-card__button" data-product="Наушники Sony" type="button">
+          Заказать
+         </button>
+        </div>
+       </div>
+      </article>
+      <article class="product-card">
+       <a class="product-card__image" href="product.html">
+        <img alt="Фотография: Умные часы Apple Watch" height="1120" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" src="images/product-watch-480.webp" srcset="images/product-watch-480.webp 480w, images/product-watch-960.webp 960w" width="960"/>
+       </a>
+       <div class="product-card__content">
+        <span class="eyebrow">
+         Хит продаж
+        </span>
+        <h3>
+         <a href="product.html">
+          Умные часы Apple Watch
+         </a>
+        </h3>
+        <p>
+         Контроль активности и уведомления.
+        </p>
+        <div class="product-card__bottom">
+         <strong class="price">
+          6 490 ₽
+         </strong>
+         <button class="button product-card__button" data-product="Умные часы Apple Watch" type="button">
+          Заказать
+         </button>
+        </div>
+       </div>
+      </article>
+      <article class="product-card">
+       <a class="product-card__image" href="product.html">
+        <img alt="Фотография: Портативная колонка JBL" height="641" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" src="images/product-speaker-480.webp" srcset="images/product-speaker-480.webp 480w, images/product-speaker-960.webp 960w" width="960"/>
+       </a>
+       <div class="product-card__content">
+        <span class="eyebrow">
+         Хит продаж
+        </span>
+        <h3>
+         <a href="product.html">
+          Портативная колонка JBL
+         </a>
+        </h3>
+        <p>
+         Компактная акустика для поездок.
+        </p>
+        <div class="product-card__bottom">
+         <strong class="price">
+          3 290 ₽
+         </strong>
+         <button class="button product-card__button" data-product="Портативная колонка JBL" type="button">
+          Заказать
+         </button>
+        </div>
+       </div>
+      </article>
+      <article class="product-card">
+       <a class="product-card__image" href="product.html">
+        <img alt="Фотография: Фотоаппарат Canon PowerShot G7 X" height="960" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" src="images/product-camera-480.webp" srcset="images/product-camera-480.webp 480w, images/product-camera-960.webp 960w" width="960"/>
+       </a>
+       <div class="product-card__content">
+        <span class="eyebrow">
+         Новинка
+        </span>
+        <h3>
+         <a href="product.html">
+          Фотоаппарат Canon PowerShot G7 X
+         </a>
+        </h3>
+        <p>
+         Простое решение для повседневной съёмки.
+        </p>
+        <div class="product-card__bottom">
+         <strong class="price">
+          12 990 ₽
+         </strong>
+         <button class="button product-card__button" data-product="Фотоаппарат Canon PowerShot G7 X" type="button">
+          Заказать
+         </button>
+        </div>
+       </div>
+      </article>
+     </div>
+     <p class="empty-state" hidden="" id="empty-state">
+      По заданным параметрам товары не найдены. Измените фильтры.
+     </p>
+    </section>
+   </div>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <p>
+     © 2026 ShopProject. Учебный проект.
+    </p>
+    <p>
+     Дисциплина: «Фронтенд и бэкенд разработка»
+    </p>
+    <a href="contacts.html">
+     Связаться с нами
+    </a>
+   </div>
+  </footer>
+ </body>
+</html>
+

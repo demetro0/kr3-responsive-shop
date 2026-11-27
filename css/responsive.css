@@ -1,0 +1,242 @@
+
+/* ---------- 1. Крупные телефоны: от 430 px ---------- */
+
+@media (min-width: 430px) {
+    :root {
+        --container-gutter: 20px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product-card__bottom {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .product-card__bottom .button {
+        width: auto;
+    }
+}
+
+/* ---------- 2. Планшеты: от 768 px ---------- */
+
+@media (min-width: 768px) {
+    :root {
+        --container-gutter: 24px;
+    }
+
+    .site-header__inner {
+        min-height: 76px;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .site-nav {
+        position: static;
+        display: block;
+        padding: 0;
+        border: 0;
+        background: transparent;
+        box-shadow: none;
+    }
+
+    .site-nav__list {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 2px;
+    }
+
+    .site-nav a {
+        padding: 9px 10px;
+        font-size: 0.92rem;
+    }
+
+    .hero {
+        grid-template-columns: minmax(0, 1.2fr) minmax(180px, 0.8fr);
+        align-items: center;
+        gap: 28px;
+        min-height: 300px;
+        margin-top: 28px;
+        margin-bottom: 54px;
+        padding: clamp(28px, 5vw, 56px);
+    }
+
+    .hero__visual {
+        width: min(100%, 230px);
+        min-height: 190px;
+        justify-self: center;
+    }
+
+    .hero__text {
+        font-size: 1.05rem;
+    }
+
+    .section {
+        margin-block: 54px;
+    }
+
+    .section-heading {
+        flex-direction: row;
+        align-items: flex-end;
+        justify-content: space-between;
+    }
+
+    .products-grid {
+        gap: 20px;
+    }
+
+    .benefits,
+    .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .benefits {
+        margin-block: 56px;
+    }
+
+    .catalog-layout {
+        grid-template-columns: minmax(220px, 260px) minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .catalog-filters {
+        padding: 18px;
+    }
+
+    .catalog-toolbar {
+        justify-content: flex-end;
+    }
+
+    .catalog-toolbar h2 {
+        width: auto;
+        margin-right: auto;
+    }
+
+    .catalog-toolbar select {
+        flex: 0 1 190px;
+    }
+
+    .product-detail {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+        gap: 28px;
+        margin-bottom: 54px;
+    }
+
+    .product-detail__info {
+        align-items: flex-start;
+    }
+
+    .product-detail__info .button {
+        width: auto;
+    }
+
+    .form-panel {
+        padding: 28px;
+    }
+
+    .form-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .form-field--wide {
+        grid-column: 1 / -1;
+    }
+
+    .footer-inner {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+    }
+}
+
+/* ---------- 3. Небольшие компьютеры: от 1024 px ---------- */
+
+@media (min-width: 1024px) {
+    .site-nav__list {
+        gap: 6px;
+    }
+
+    .site-nav a {
+        padding: 10px 12px;
+        font-size: 1rem;
+    }
+
+    .hero {
+        min-height: 340px;
+        margin-top: 36px;
+        margin-bottom: 64px;
+        padding: clamp(36px, 6vw, 72px);
+    }
+
+    .hero__visual {
+        width: min(100%, 270px);
+        min-height: 220px;
+    }
+
+    .hero__text {
+        font-size: 1.1rem;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+    }
+
+    .product-card__bottom {
+        gap: 10px;
+    }
+
+    .benefits,
+    .contact-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .catalog-layout {
+        grid-template-columns: 260px minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .catalog-filters {
+        position: sticky;
+        top: 18px;
+    }
+
+    .product-detail {
+        gap: 42px;
+    }
+
+    .page-main {
+        padding-top: 28px;
+    }
+
+    .page-heading {
+        margin-bottom: 32px;
+    }
+}
+
+/* ---------- 4. Широкие мониторы: от 1440 px ---------- */
+
+@media (min-width: 1440px) {
+    .hero {
+        gap: 40px;
+    }
+
+    .products-grid {
+        gap: 24px;
+    }
+
+    .product-card__content {
+        padding: 20px;
+    }
+}

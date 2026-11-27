@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <title>
+   Оформление заявки — ShopProject
+  </title>
+  <meta content="Форма оформления заявки интернет-магазина." name="description"/>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#123b63" name="theme-color"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/responsive.css" rel="stylesheet"/>
+  <script defer="" src="js/main.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Перейти к основному содержимому
+  </a>
+  <header class="site-header">
+   <div class="site-header__inner">
+    <a aria-label="ShopProject — главная" class="site-logo" href="index.html">
+     ShopProject
+    </a>
+    <button aria-controls="primary-navigation" aria-expanded="false" class="menu-toggle" type="button">
+     Меню
+     <span aria-hidden="true">
+      ☰
+     </span>
+    </button>
+    <nav aria-label="Основная навигация" class="site-nav" id="primary-navigation">
+     <ul class="site-nav__list">
+      <li>
+       <a href="index.html">
+        Главная
+       </a>
+      </li>
+      <li>
+       <a href="catalog.html">
+        Каталог
+       </a>
+      </li>
+      <li>
+       <a href="product.html">
+        Товар
+       </a>
+      </li>
+      <li>
+       <a href="order.html">
+        Оформить заказ
+       </a>
+      </li>
+      <li>
+       <a href="contacts.html">
+        Контакты
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main class="container page-main" id="main">
+   <nav aria-label="Хлебные крошки" class="breadcrumbs">
+    <a href="index.html">
+     Главная
+    </a>
+    <span aria-current="page">
+     Оформление заявки
+    </span>
+   </nav>
+   <header class="page-heading">
+    <p class="eyebrow">
+     Свяжитесь с нами
+    </p>
+    <h1>
+     Оформление заявки
+    </h1>
+    <p>
+     Заполните форму, и мы сможем связаться с вами по указанным контактам.
+    </p>
+   </header>
+   <section class="form-panel">
+    <h2>
+     Данные для связи
+    </h2>
+    <form action="#" class="request-form" id="request-form" method="post">
+     <div class="form-grid">
+      <div class="form-field">
+       <label for="customer-name">
+        Имя
+        <span aria-hidden="true">
+         *
+        </span>
+       </label>
+       <input autocomplete="name" id="customer-name" minlength="2" name="name" required="" type="text"/>
+      </div>
+      <div class="form-field">
+       <label for="customer-email">
+        Электронная почта
+        <span aria-hidden="true">
+         *
+        </span>
+       </label>
+       <input autocomplete="email" id="customer-email" name="email" required="" type="email"/>
+      </div>
+      <div class="form-field">
+       <label for="customer-phone">
+        Телефон
+       </label>
+       <input autocomplete="tel" id="customer-phone" inputmode="tel" name="phone" placeholder="+7 (900) 000-00-00" type="tel"/>
+      </div>
+      <div class="form-field">
+       <label for="customer-topic">
+        Тема обращения
+        <span aria-hidden="true">
+         *
+        </span>
+       </label>
+       <select id="customer-topic" name="topic" required="">
+        <option value="">
+         Выберите тему
+        </option>
+        <option>
+         Заказ товара
+        </option>
+        <option>
+         Консультация
+        </option>
+        <option>
+         Доставка
+        </option>
+       </select>
+      </div>
+      <div class="form-field form-field--wide">
+       <label for="customer-comment">
+        Комментарий
+       </label>
+       <textarea id="customer-comment" name="comment" placeholder="Дополнительная информация" rows="5"></textarea>
+      </div>
+      <div class="form-field form-field--wide">
+       <label class="check-label">
+        <input name="agreement" required="" type="checkbox"/>
+        Я согласен(на) на обработку данных
+        <span aria-hidden="true">
+         *
+        </span>
+       </label>
+      </div>
+     </div>
+     <p class="form-note">
+      Поля, отмеченные звёздочкой, обязательны для заполнения.
+     </p>
+     <button class="button" type="submit">
+      Отправить заявку
+     </button>
+     <p aria-live="polite" class="form-status" id="form-status" role="status">
+     </p>
+    </form>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <p>
+     © 2026 ShopProject. Учебный проект.
+    </p>
+    <p>
+     Дисциплина: «Фронтенд и бэкенд разработка»
+    </p>
+    <a href="contacts.html">
+     Связаться с нами
+    </a>
+   </div>
+  </footer>
+ </body>
+</html>
+

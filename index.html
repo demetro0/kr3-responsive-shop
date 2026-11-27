@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+ <head>
+  <title>
+   ShopProject — интернет-магазин
+  </title>
+  <meta content="Учебный интернет-магазин электроники: каталог товаров и оформление заявки." name="description"/>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="#123b63" name="theme-color"/>
+  <link href="css/style.css" rel="stylesheet"/>
+  <link href="css/responsive.css" rel="stylesheet"/>
+  <script defer="" src="js/main.js">
+  </script>
+ </head>
+ <body>
+  <a class="skip-link" href="#main">
+   Перейти к основному содержимому
+  </a>
+  <header class="site-header">
+   <div class="site-header__inner">
+    <a aria-label="ShopProject — главная" class="site-logo" href="index.html">
+     ShopProject
+    </a>
+    <button aria-controls="primary-navigation" aria-expanded="false" class="menu-toggle" type="button">
+     Меню
+     <span aria-hidden="true">
+      ☰
+     </span>
+    </button>
+    <nav aria-label="Основная навигация" class="site-nav" id="primary-navigation">
+     <ul class="site-nav__list">
+      <li>
+       <a href="index.html">
+        Главная
+       </a>
+      </li>
+      <li>
+       <a href="catalog.html">
+        Каталог
+       </a>
+      </li>
+      <li>
+       <a href="product.html">
+        Товар
+       </a>
+      </li>
+      <li>
+       <a href="order.html">
+        Оформить заказ
+       </a>
+      </li>
+      <li>
+       <a href="contacts.html">
+        Контакты
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <main id="main">
+   <section class="hero container">
+    <div class="hero__content">
+     <p class="eyebrow">
+      Техника для повседневных задач
+     </p>
+     <h1>
+      Выбирайте технологии с умом
+     </h1>
+     <p class="hero__text">
+      Учебный интернет-магазин ShopProject: каталог электроники, подробные характеристики и удобное оформление заявки.
+     </p>
+     <a class="button" href="catalog.html">
+      Перейти в каталог
+     </a>
+    </div>
+    <div aria-hidden="true" class="hero__visual">
+     <span>
+      SHOP
+     </span>
+     <strong>
+      01
+     </strong>
+    </div>
+   </section>
+   <section class="section container" id="popular">
+    <div class="section-heading">
+     <div>
+      <p class="eyebrow">
+       Подборка магазина
+      </p>
+      <h2>
+       Популярные товары
+      </h2>
+     </div>
+     <a class="text-link" href="catalog.html">
+      Весь каталог →
+     </a>
+    </div>
+    <div class="products-grid">
+     <article class="product-card">
+      <a class="product-card__image" href="product.html">
+       <img alt="Фотография: Наушники Sony" height="960" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" src="images/product-headphones-480.webp" srcset="images/product-headphones-480.webp 480w, images/product-headphones-960.webp 960w" width="960"/>
+      </a>
+      <div class="product-card__content">
+       <span class="eyebrow">
+        Хит продаж
+       </span>
+       <h3>
+        <a href="product.html">
+         Наушники Sony
+        </a>
+       </h3>
+       <p>
+        Чистый звук и удобная посадка.
+       </p>
+       <div class="product-card__bottom">
+        <strong class="price">
+         4 990 ₽
+        </strong>
+        <button class="button product-card__button" data-product="Наушники Sony" type="button">
+         Заказать
+        </button>
+       </div>
+      </div>
+     </article>
+     <article class="product-card">
+      <a class="product-card__image" href="product.html">
+       <img alt="Фотография: Умные часы Apple Watch" height="1120" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" src="images/product-watch-480.webp" srcset="images/product-watch-480.webp 480w, images/product-watch-960.webp 960w" width="960"/>
+      </a>
+      <div class="product-card__content">
+       <span class="eyebrow">
+        Хит продаж
+       </span>
+       <h3>
+        <a href="product.html">
+         Умные часы Apple Watch
+        </a>
+       </h3>
+       <p>
+        Контроль активности и уведомления.
+       </p>
+       <div class="product-card__bottom">
+        <strong class="price">
+         6 490 ₽
+        </strong>
+        <button class="button product-card__button" data-product="Умные часы Apple Watch" type="button">
+         Заказать
+        </button>
+       </div>
+      </div>
+     </article>
+     <article class="product-card">
+      <a class="product-card__image" href="product.html">
+       <img alt="Фотография: Портативная колонка JBL" height="641" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" src="images/product-speaker-480.webp" srcset="images/product-speaker-480.webp 480w, images/product-speaker-960.webp 960w" width="960"/>
+      </a>
+      <div class="product-card__content">
+       <span class="eyebrow">
+        Хит продаж
+       </span>
+       <h3>
+        <a href="product.html">
+         Портативная колонка JBL
+        </a>
+       </h3>
+       <p>
+        Компактная акустика для поездок.
+       </p>
+       <div class="product-card__bottom">
+        <strong class="price">
+         3 290 ₽
+        </strong>
+        <button class="button product-card__button" data-product="Портативная колонка JBL" type="button">
+         Заказать
+        </button>
+       </div>
+      </div>
+     </article>
+     <article class="product-card">
+      <a class="product-card__image" href="product.html">
+       <img alt="Фотография: Фотоаппарат Canon PowerShot G7 X" height="960" loading="lazy" sizes="(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw" src="images/product-camera-480.webp" srcset="images/product-camera-480.webp 480w, images/product-camera-960.webp 960w" width="960"/>
+      </a>
+      <div class="product-card__content">
+       <span class="eyebrow">
+        Новинка
+       </span>
+       <h3>
+        <a href="product.html">
+         Фотоаппарат Canon PowerShot G7 X
+        </a>
+       </h3>
+       <p>
+        Простое решение для повседневной съёмки.
+       </p>
+       <div class="product-card__bottom">
+        <strong class="price">
+         12 990 ₽
+        </strong>
+        <button class="button product-card__button" data-product="Фотоаппарат Canon PowerShot G7 X" type="button">
+         Заказать
+        </button>
+       </div>
+      </div>
+     </article>
+    </div>
+   </section>
+   <section class="benefits container" id="advantages">
+    <article>
+     <span>
+      01
+     </span>
+     <h2>
+      Понятный выбор
+     </h2>
+     <p>
+      Основные характеристики собраны в карточках товаров.
+     </p>
+    </article>
+    <article>
+     <span>
+      02
+     </span>
+     <h2>
+      Удобный заказ
+     </h2>
+     <p>
+      Заявку можно оставить на сайте с компьютера или телефона.
+     </p>
+    </article>
+    <article>
+     <span>
+      03
+     </span>
+     <h2>
+      Поддержка
+     </h2>
+     <p>
+      Контактная информация доступна на отдельной странице.
+     </p>
+    </article>
+   </section>
+  </main>
+  <footer class="site-footer">
+   <div class="container footer-inner">
+    <p>
+     © 2026 ShopProject. Учебный проект.
+    </p>
+    <p>
+     Дисциплина: «Фронтенд и бэкенд разработка»
+    </p>
+    <a href="contacts.html">
+     Связаться с нами
+    </a>
+   </div>
+  </footer>
+  <dialog aria-labelledby="dialog-title" class="order-dialog" id="order-dialog">
+   <div class="dialog-heading">
+    <h2 id="dialog-title">
+     Оформление заявки
+    </h2>
+    <button aria-label="Закрыть окно" class="icon-button" id="close-order-dialog" type="button">
+     ×
+    </button>
+   </div>
+   <p class="dialog-product" id="dialog-product">
+   </p>
+   <form action="#" class="request-form" id="request-form" method="post">
+    <div class="form-grid">
+     <div class="form-field">
+      <label for="customer-name">
+       Имя
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+      <input autocomplete="name" id="customer-name" minlength="2" name="name" required="" type="text"/>
+     </div>
+     <div class="form-field">
+      <label for="customer-email">
+       Электронная почта
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+      <input autocomplete="email" id="customer-email" name="email" required="" type="email"/>
+     </div>
+     <div class="form-field">
+      <label for="customer-phone">
+       Телефон
+      </label>
+      <input autocomplete="tel" id="customer-phone" inputmode="tel" name="phone" placeholder="+7 (900) 000-00-00" type="tel"/>
+     </div>
+     <div class="form-field">
+      <label for="customer-topic">
+       Тема обращения
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+      <select id="customer-topic" name="topic" required="">
+       <option value="">
+        Выберите тему
+       </option>
+       <option>
+        Заказ товара
+       </option>
+       <option>
+        Консультация
+       </option>
+       <option>
+        Доставка
+       </option>
+      </select>
+     </div>
+     <div class="form-field form-field--wide">
+      <label for="customer-comment">
+       Комментарий
+      </label>
+      <textarea id="customer-comment" name="comment" placeholder="Дополнительная информация" rows="5"></textarea>
+     </div>
+     <div class="form-field form-field--wide">
+      <label class="check-label">
+       <input name="agreement" required="" type="checkbox"/>
+       Я согласен(на) на обработку данных
+       <span aria-hidden="true">
+        *
+       </span>
+      </label>
+     </div>
+    </div>
+    <p class="form-note">
+     Поля, отмеченные звёздочкой, обязательны для заполнения.
+    </p>
+    <button class="button" type="submit">
+     Отправить заявку
+    </button>
+    <p aria-live="polite" class="form-status" id="form-status" role="status">
+    </p>
+   </form>
+  </dialog>
+ </body>
+</html>
+
